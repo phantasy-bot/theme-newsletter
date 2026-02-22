@@ -1,0 +1,21 @@
+{
+  "name": "newsletter",
+  "displayName": "Newsletter",
+  "version": "1.0.0",
+  "description": "Newsletter subscription landing page",
+  "author": "Phantasy Labs",
+  "pages": {
+    "index": { "template": "pages/index.html", "route": "/" }
+  },
+  "layouts": {
+    "base": "layouts/base.html"
+  },
+  "assets": "assets/",
+  "configSchema": {
+    "accentColor": { "type": "color", "default": "#6366f1", "label": "Accent Color" },
+    "showCount": { "type": "boolean", "default": true, "label": "Show Subscriber Count" },
+    "placeholderText": { "type": "string", "default": "Enter your email", "label": "Email Placeholder" },
+    "buttonText": { "type": "string", "default": "Subscribe", "label": "Button Text" },
+    "showSocialProof": { "type": "boolean", "default": true, "label": "Show Social Proof" }
+  }
+}

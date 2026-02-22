@@ -1,0 +1,59 @@
+<section class="hero">
+  <h1 class="hero-title">{{agent.name}}</h1>
+  {{#if agent.bio}}<p class="hero-tagline">{{agent.bio}}</p>{{/if}}
+</section>
+
+<section class="signup">
+  <form class="signup-form" id="newsletter-form">
+    <div class="form-group">
+      <input 
+        type="email" 
+        name="email" 
+        placeholder="{{theme.placeholderText}}" 
+        required
+        autocomplete="email"
+      >
+      <button type="submit">{{theme.buttonText}}</button>
+    </div>
+    <p class="form-note">No spam. Unsubscribe anytime.</p>
+  </form>
+</section>
+
+{{#if theme.showCount}}
+<section class="stats">
+  <p class="subscriber-count">
+    <strong>2,847</strong> subscribers
+  </p>
+</section>
+{{/if}}
+
+{{#if theme.showSocialProof}}
+<section class="social-proof">
+  <h2>What readers say</h2>
+  <div class="testimonials">
+    <blockquote>
+      <p>"Always look forward to the updates. Concise and valuable."</p>
+      <cite>— Alex M.</cite>
+    </blockquote>
+    <blockquote>
+      <p>"One of the few newsletters I actually read every week."</p>
+      <cite>— Jordan K.</cite>
+    </blockquote>
+    <blockquote>
+      <p>"Great insights, no fluff. Highly recommended."</p>
+      <cite>— Sam T.</cite>
+    </blockquote>
+  </div>
+</section>
+{{/if}}
+
+<footer class="page-footer">
+  {{#if agent.socialLinks}}
+  <nav class="footer-links">
+    {{#each agent.socialLinks}}
+    <a href="{{url}}" target="_blank" rel="noopener noreferrer">{{platform}}</a>
+    {{/each}}
+  </nav>
+  {{/if}}
+  <p class="footer-note">Built with <a href="https://phantasy.ai" target="_blank" rel="noopener">Phantasy</a></p>
+</footer>
