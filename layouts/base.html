@@ -1,41 +1,11 @@
-<!DOCTYPE html>
-<html lang="{{site.language}}">
+<!doctype html>
+<html>
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{site.title}}</title>
-  <meta name="description" content="{{site.description}}">
-
-  <!-- Open Graph -->
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="{{site.title}}">
-  <meta property="og:description" content="{{site.description}}">
-  <meta property="og:url" content="{{site.url}}{{currentPath}}">
-  {{#if site.ogImage}}<meta property="og:image" content="{{site.ogImage}}">{{/if}}
-
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="{{site.title}}">
-  <meta name="twitter:description" content="{{site.description}}">
-  {{#if site.ogImage}}<meta name="twitter:image" content="{{site.ogImage}}">{{/if}}
-
-  {{#if site.favicon}}<link rel="icon" href="{{site.favicon}}">{{/if}}
-
-  <link rel="stylesheet" href="/theme-assets/style.css">
-
-  <style>:root { --accent: {{theme.accentColor}}; }</style>
-
-  {{#if customCss}}<style>{{{customCss}}}</style>{{/if}}
-  {{{customHead}}}
+  <meta charset="utf-8" />
+  <title>Newsletter</title>
+  <link rel="stylesheet" href="/theme-assets/styles.css" />
 </head>
 <body>
-  <main class="container">
-    {{{body}}}
-  </main>
-
-  <footer class="site-footer">
-    <p>&copy; {{year}} {{agent.name}}</p>
-  </footer>
-
+  {{{content}}}
 </body>
 </html>
