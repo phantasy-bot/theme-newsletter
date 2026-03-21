@@ -1,21 +1,26 @@
 {
   "name": "newsletter",
   "displayName": "Newsletter",
-  "version": "1.0.0",
-  "description": "Newsletter subscription landing page",
+  "version": "2.0.1",
+  "description": "Email-first publishing theme for content drops, subscription growth, and campaign archives.",
   "author": "Phantasy Labs",
+  "workspace": "site",
+  "extensionKind": "presentation",
   "pages": {
-    "index": { "template": "pages/index.html", "route": "/" }
+    "index": {
+      "template": "pages/index.html",
+      "route": "/"
+    }
   },
   "layouts": {
     "base": "layouts/base.html"
   },
-  "assets": "assets/",
+  "assets": "assets",
   "configSchema": {
-    "accentColor": { "type": "color", "default": "#6366f1", "label": "Accent Color" },
-    "showCount": { "type": "boolean", "default": true, "label": "Show Subscriber Count" },
-    "placeholderText": { "type": "string", "default": "Enter your email", "label": "Email Placeholder" },
-    "buttonText": { "type": "string", "default": "Subscribe", "label": "Button Text" },
-    "showSocialProof": { "type": "boolean", "default": true, "label": "Show Social Proof" }
+    "accentColor": {
+      "type": "color",
+      "default": "#f59e0b",
+      "label": "Accent Color"
+    }
   }
 }
