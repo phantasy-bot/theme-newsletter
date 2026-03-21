@@ -1,59 +1,45 @@
 <section class="hero">
-  <h1 class="hero-title">{{agent.name}}</h1>
-  {{#if agent.bio}}<p class="hero-tagline">{{agent.bio}}</p>{{/if}}
+  <p class="heroKicker">Companion site theme</p>
+  <h1>{{site.title}}</h1>
+  <p class="heroLead">{{site.description}}</p>
+  <div class="heroActions">
+    {{#each agent.socialLinks}}
+      <a href="{{url}}" class="heroButton" target="_blank" rel="noopener">{{platform}}</a>
+    {{/each}}
+  </div>
 </section>
 
-<section class="signup">
-  <form class="signup-form" id="newsletter-form">
-    <div class="form-group">
-      <input 
-        type="email" 
-        name="email" 
-        placeholder="{{theme.placeholderText}}" 
-        required
-        autocomplete="email"
-      >
-      <button type="submit">{{theme.buttonText}}</button>
+<section class="grid">
+  <article class="panel">
+    <p class="panelLabel">About</p>
+    <h2>{{agent.name}}</h2>
+    <p>{{agent.bio}}</p>
+  </article>
+  <article class="panel">
+    <p class="panelLabel">Personality</p>
+    <h2>How the companion shows up</h2>
+    <p>{{agent.personality}}</p>
+  </article>
+</section>
+
+{{#if page.posts}}
+<section class="panel feedPanel">
+  <div class="feedHeader">
+    <div>
+      <p class="panelLabel">Content</p>
+      <h2>Latest posts</h2>
     </div>
-    <p class="form-note">No spam. Unsubscribe anytime.</p>
-  </form>
-</section>
-
-{{#if theme.showCount}}
-<section class="stats">
-  <p class="subscriber-count">
-    <strong>2,847</strong> subscribers
-  </p>
-</section>
-{{/if}}
-
-{{#if theme.showSocialProof}}
-<section class="social-proof">
-  <h2>What readers say</h2>
-  <div class="testimonials">
-    <blockquote>
-      <p>"Always look forward to the updates. Concise and valuable."</p>
-      <cite>— Alex M.</cite>
-    </blockquote>
-    <blockquote>
-      <p>"One of the few newsletters I actually read every week."</p>
-      <cite>— Jordan K.</cite>
-    </blockquote>
-    <blockquote>
-      <p>"Great insights, no fluff. Highly recommended."</p>
-      <cite>— Sam T.</cite>
-    </blockquote>
+  </div>
+  <div class="feedList">
+    {{#each page.posts}}
+      <article class="feedItem">
+        <div>
+          <h3><a href="/blog/{{slug}}">{{title}}</a></h3>
+          {{#if excerpt}}<p>{{excerpt}}</p>{{/if}}
+        </div>
+        <span>{{formatDate publishedAt}}</span>
+      </article>
+    {{/each}}
   </div>
 </section>
 {{/if}}
-
-<footer class="page-footer">
-  {{#if agent.socialLinks}}
-  <nav class="footer-links">
-    {{#each agent.socialLinks}}
-    <a href="{{url}}" target="_blank" rel="noopener noreferrer">{{platform}}</a>
-    {{/each}}
-  </nav>
-  {{/if}}
-  <p class="footer-note">Built with <a href="https://phantasy.ai" target="_blank" rel="noopener">Phantasy</a></p>
-</footer>

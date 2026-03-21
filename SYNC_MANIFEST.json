@@ -1,0 +1,7 @@
+{
+  "slug": "theme-newsletter",
+  "kind": "theme",
+  "repoUrl": "https://github.com/phantasy-bot/theme-newsletter",
+  "phase": "source-extracted",
+  "packageName": "@phantasy/theme-newsletter"
+}
